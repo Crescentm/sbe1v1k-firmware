@@ -15,8 +15,8 @@ r42138 kernel is 6228904 bytes, about 1.06 MiB below the limit.
 diff --git a/target/linux/qualcommbe/image/ipq95xx.mk b/target/linux/qualcommbe/image/ipq95xx.mk
 --- a/target/linux/qualcommbe/image/ipq95xx.mk
 +++ b/target/linux/qualcommbe/image/ipq95xx.mk
-@@ -25,6 +25,7 @@ define Device/askey_sbe1v1k
- 	DEVICE_ALT1_MODEL := SBE1V1K
+@@ -29,6 +29,7 @@ define Device/askey_sbe1v1k
+ 	DEVICE_ALT3_MODEL := EBE1V1K
  	DEVICE_DTS_CONFIG := config@rtq7300t-rev0
  	KERNEL_LOADADDR := 0x42200000
 +	KERNEL_SIZE := 7168k

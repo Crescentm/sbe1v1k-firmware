@@ -51,8 +51,8 @@ index 10f5a99922..aea0074130 100644
  
  import {
  	append, append_raw, append_vars, dump_config, flush_config, set_default,
--	wiphy_info, wiphy_band
-+	wiphy_info, wiphy_band, log
+-	wiphy_info, wiphy_band, wiphy_ext_feature
++	wiphy_info, wiphy_band, wiphy_ext_feature, log
  } from 'wifi.common';
  import { validate } from 'wifi.validate';
  import * as netifd from 'wifi.netifd';

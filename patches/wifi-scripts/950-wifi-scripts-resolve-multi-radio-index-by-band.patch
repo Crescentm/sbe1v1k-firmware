@@ -125,6 +125,6 @@ index e477b1f455..ceca6bbed7 100644
 +	return current;
 +};
 +
- export function log(msg) {
- 	printf(`wifi-scripts: ${msg}\n`);
+ export function wiphy_ext_feature(info, flag) {
+ 	return !!(info.extended_features?.[flag / 8] & (1 << (flag % 8)));
  };
